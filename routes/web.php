@@ -1,6 +1,11 @@
 <?php
 
+use App\Http\Controllers\frontend\addDetailController;
+use App\Http\Controllers\frontend\categoryController;
+use App\Http\Controllers\frontend\categoryDetailController;
+use App\Http\Controllers\frontend\indexController;
 use App\Http\Controllers\ProfileController;
+use Illuminate\Routing\Router;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -14,9 +19,15 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/admin',function(){
+    return view('admin.index');
 });
+
+// frontend Routes
+Route::get('/',[indexController::class,'index']);
+Route::get('/category',[categoryController::class,'index']);
+Route::get('/category-detail',[categoryDetailController::class,'index']);
+Route::get('/ad-detail',[addDetailController::class,'index']);
 
 Route::get('/dashboard', function () {
     return view('dashboard');
@@ -29,3 +40,4 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__.'/auth.php';
+

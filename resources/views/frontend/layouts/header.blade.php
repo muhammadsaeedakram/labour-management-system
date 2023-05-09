@@ -14,12 +14,13 @@
         content="classicads, classified, ads, classified ads, listing, business, directory, jobs, marketing, portal, advertising, local, posting, ad listing, ad posting,">
     <title>Home - Classicads</title>
     <link rel="icon" href="images/favicon.png">
-    <link rel="stylesheet" href="fonts/flaticon/flaticon.css">
-    <link rel="stylesheet" href="fonts/font-awesome/fontawesome.css">
-    <link rel="stylesheet" href="css/vendor/slick.min.css">
-    <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
-    <link rel="stylesheet" href="css/custom/main.css">
-    <link rel="stylesheet" href="css/custom/index.css">
+    <link rel="stylesheet" href="{{url('public/frontend/fonts/flaticon/flaticon.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/fonts/font-awesome/fontawesome.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/css/vendor/slick.min.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/css/vendor/bootstrap.min.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/css/custom/main.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/css/custom/index.css')}}">
+    <link rel="stylesheet" href="{{url('public/frontend/css/custom/ad-details.css')}}">
 </head>
 
 <body>
@@ -27,9 +28,9 @@
         <div class="container">
             <div class="header-content">
                 <div class="header-left"><button type="button" class="header-widget sidebar-btn"><i
-                            class="fas fa-align-left"></i></button><a href="index.html" class="header-logo"><img
-                            src="images/logo.png" alt="logo"></a><a href="user-form.html"
-                        class="header-widget header-user"><img src="images/user.png" alt="user"><span>join
+                            class="fas fa-align-left"></i></button><a href="{{url('/')}}" class="header-logo"><img
+                            src="{{url('/public/frontend/images/logo.png')}}" alt="logo"></a><a href="user-form.html"
+                        class="header-widget header-user"><img src="{{url('/public/frontend/images/user.png')}}" alt="user"><span>join
                             me</span></a><button type="button" class="header-widget search-btn"><i
                             class="fas fa-search"></i></button></div>
                 <form class="header-form">
@@ -59,7 +60,7 @@
                                 </div>
                                 <ul class="message-list">
                                     <li class="message-item unread"><a href="message.html" class="message-link">
-                                            <div class="message-img active"><img src="images/avatar/01.jpg"
+                                            <div class="message-img active"><img src="{{url('/public/frontend/images/avatar/01.jpg')}}"
                                                     alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>miron mahmud <span>now</span></h6>
@@ -67,7 +68,7 @@
                                             </div><span class="message-count">4</span>
                                         </a></li>
                                     <li class="message-item"><a href="message.html" class="message-link">
-                                            <div class="message-img active"><img src="images/avatar/03.jpg"
+                                            <div class="message-img active"><img src="{{url('/public/frontend/images/avatar/03.jpg')}}"
                                                     alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>shipu ahmed <span>3m</span></h6>
@@ -75,7 +76,7 @@
                                             </div>
                                         </a></li>
                                     <li class="message-item unread"><a href="message.html" class="message-link">
-                                            <div class="message-img"><img src="images/avatar/02.jpg" alt="avatar">
+                                            <div class="message-img"><img src="{{url('/public/frontend/images/avatar/02.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="message-text">
                                                 <h6>tahmina bonny <span>2h</span></h6>
@@ -83,7 +84,7 @@
                                             </div><span class="message-count">12</span>
                                         </a></li>
                                     <li class="message-item"><a href="message.html" class="message-link">
-                                            <div class="message-img active"><img src="images/avatar/04.jpg"
+                                            <div class="message-img active"><img src="{{url('/public/frontend/images/avatar/04.jpg')}}"
                                                     alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>nasrullah <span>5d</span></h6>
@@ -91,14 +92,14 @@
                                             </div>
                                         </a></li>
                                     <li class="message-item"><a href="message.html" class="message-link">
-                                            <div class="message-img"><img src="images/user.png" alt="avatar"></div>
+                                            <div class="message-img"><img src="{{url('/public/frontend/images/user.png')}}" alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>saikul azam <span>7w</span></h6>
                                                 <p><span>me:</span>How are you my best frien...</p>
                                             </div>
                                         </a></li>
                                     <li class="message-item"><a href="message.html" class="message-link">
-                                            <div class="message-img active"><img src="images/avatar/02.jpg"
+                                            <div class="message-img active"><img src="{{url('/public/frontend/images/avatar/02.jpg')}}"
                                                     alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>munni akter <span>9m</span></h6>
@@ -106,7 +107,7 @@
                                             </div>
                                         </a></li>
                                     <li class="message-item"><a href="message.html" class="message-link">
-                                            <div class="message-img active"><img src="images/avatar/03.jpg"
+                                            <div class="message-img active"><img src="{{url('/public/frontend/images/avatar/03.jpg')}}"
                                                     alt="avatar"></div>
                                             <div class="message-text">
                                                 <h6>shahin alam <span>1y</span></h6>
@@ -124,7 +125,7 @@
                                 </div>
                                 <ul class="notify-list">
                                     <li class="notify-item active"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/01.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/01.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>miron mahmud</span>has added the
@@ -133,7 +134,7 @@
                                             </div>
                                         </a></li>
                                     <li class="notify-item"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/02.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/02.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>tahmina bonny</span>gave you a
@@ -142,7 +143,7 @@
                                             </div>
                                         </a></li>
                                     <li class="notify-item"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/03.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/03.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>shipu ahmed</span>and <span>4
@@ -151,7 +152,7 @@
                                             </div>
                                         </a></li>
                                     <li class="notify-item"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/02.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/02.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>miron mahmud</span>has added the
@@ -160,7 +161,7 @@
                                             </div>
                                         </a></li>
                                     <li class="notify-item"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/04.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/04.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>labonno khan</span>gave you a
@@ -169,7 +170,7 @@
                                             </div>
                                         </a></li>
                                     <li class="notify-item"><a href="#" class="notify-link">
-                                            <div class="notify-img"><img src="images/avatar/01.jpg" alt="avatar">
+                                            <div class="notify-img"><img src="{{url('/public/frontend/images/avatar/01.jpg')}}" alt="avatar">
                                             </div>
                                             <div class="notify-content">
                                                 <p class="notify-text"><span>azam khan</span>and <span>4
@@ -188,11 +189,11 @@
     </header>
     <aside class="sidebar-part">
         <div class="sidebar-body">
-            <div class="sidebar-header"><a href="index.html" class="sidebar-logo"><img src="images/logo.png"
+            <div class="sidebar-header"><a href="index.html" class="sidebar-logo"><img src="{{url('/public/frontend/images/logo.png')}}"
                         alt="logo"></a><button class="sidebar-cross"><i class="fas fa-times"></i></button></div>
             <div class="sidebar-content">
                 <div class="sidebar-profile"><a href="#" class="sidebar-avatar"><img
-                            src="images/avatar/01.jpg" alt="avatar"></a>
+                            src="{{url('/public/frontend/images/avatar/01.jpg')}}" alt="avatar"></a>
                     <h4><a href="#" class="sidebar-name">Jackon Honson</a></h4><a href="ad-post.html"
                         class="btn btn-inline sidebar-post"><i class="fas fa-plus-circle"></i><span>post your
                             ad</span></a>

@@ -1,3 +1,3 @@
-@include('header')
+@include('frontend.layouts.header')
 @yield('main')
-@include('footer')
+@include('frontend.layouts.footer')

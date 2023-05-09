@@ -56,7 +56,7 @@
                 </div>
             </div>
             <div class="col-sm-6 col-md-6 col-lg-3">
-                <div class="footer-info"><a href="#"><img src="images/logo.png" alt="logo"></a>
+                <div class="footer-info"><a href="#"><img src="{{url('/public/frontend/images/logo.png')}}" alt="logo"></a>
                     <ul class="footer-count">
                         <li>
                             <h5>929,238</h5>
@@ -73,17 +73,17 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="footer-card-content">
-                    <div class="footer-payment"><a href="#"><img src="images/pay-card/01.jpg"
-                                alt="01"></a><a href="#"><img src="images/pay-card/02.jpg"
-                                alt="02"></a><a href="#"><img src="images/pay-card/03.jpg"
-                                alt="03"></a><a href="#"><img src="images/pay-card/04.jpg"
+                    <div class="footer-payment"><a href="#"><img src="{{url('/public/frontend/images/pay-card/01.jpg')}}"
+                                alt="01"></a><a href="#"><img src="{{url('/public/frontend/images/pay-card/02.jpg')}}"
+                                alt="02"></a><a href="#"><img src="{{url('/public/frontend/images/pay-card/03.jpg')}}"
+                                alt="03"></a><a href="#"><img src="{{url('/public/frontend/images/pay-card/04.jpg')}}"
                                 alt="04"></a></div>
                     <div class="footer-option"><button type="button" data-toggle="modal"
                             data-target="#language"><i class="fas fa-globe"></i>English</button><button
                             type="button" data-toggle="modal" data-target="#currency"><i
                                 class="fas fa-dollar-sign"></i>USD</button></div>
-                    <div class="footer-app"><a href="#"><img src="images/play-store.png"
-                                alt="play-store"></a><a href="#"><img src="images/app-store.png"
+                    <div class="footer-app"><a href="#"><img src="{{url('/public/frontend/images/play-store.png')}}"
+                                alt="play-store"></a><a href="#"><img src="{{url('/public/frontend/images/app-store.png')}}"
                                 alt="app-store"></a></div>
                 </div>
             </div>
@@ -132,12 +132,12 @@
         </div>
     </div>
 </div>
-<script src="js/vendor/jquery-1.12.4.min.js"></script>
-<script src="js/vendor/popper.min.js"></script>
-<script src="js/vendor/bootstrap.min.js"></script>
-<script src="js/vendor/slick.min.js"></script>
-<script src="js/custom/slick.js"></script>
-<script src="js/custom/main.js"></script>
+<script src="{{url('public/frontend/js/vendor/jquery-1.12.4.min.js')}}"></script>
+<script src="{{url('public/frontend/js/vendor/popper.min.js')}}"></script>
+<script src="{{url('public/frontend/js/vendor/bootstrap.min.js')}}"></script>
+<script src="{{url('public/frontend/js/vendor/slick.min.js')}}"></script>
+<script src="{{url('public/frontend/js/custom/slick.js')}}"></script>
+<script src="{{url('public/frontend/js/custom/main.js')}}"></script>
 </body>
-</html?> ?>
+</html?> 
 
