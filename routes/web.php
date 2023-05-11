@@ -55,6 +55,9 @@ Route::group(['prefix' => 'admin'], function()
         Route::get('addcategory',[AdminController::class,'showCategory']);
         Route::post('addcategory',[AdminController::class,'createCategory']);
         Route::get('allcategory',[AdminController::class,'allCategory']);
+        Route::get('/delete/{id}',[AdminController::class,"delete"]);
+        Route::get('/edit/{id}',[AdminController::class,"edit"]);
+        Route::post('/update/{id}',[AdminController::class,"update"]);
     });
     
 });

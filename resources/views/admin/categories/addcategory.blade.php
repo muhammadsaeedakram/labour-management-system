@@ -20,7 +20,7 @@
 
                             <div class="form-group">
                                 <label>Name</label>
-                                <input type="text" name="name" class="form-control" placeholder="Enter category" />
+                                <input type="text" name="name" value="{{old('name')}}" class="form-control" placeholder="Enter category" />
                                 <span class="text-danger">
                                     @error('name')
                                         {{ $message }}
@@ -29,7 +29,7 @@
                             </div>
                             <div class="form-group">
                                 <label>Url</label>
-                                <input type="text" name="url" class="form-control" placeholder="Enter url" />
+                                <input type="text" name="url" value="{{old('url')}}" class="form-control" placeholder="Enter url" />
                                 <span class="text-danger">
                                     @error('url')
                                         {{ $message }}
@@ -53,7 +53,7 @@
                             <div class="form-group">
                                 <label>Description</label>
                                 <textarea name="description" class="form-control" id="" placeholder="Enter description" cols="30"
-                                    rows="3"></textarea>
+                                    rows="3">{{old('url')}}</textarea>
                                     <span class="text-danger">
                                         @error('description')
                                             {{ $message }}
@@ -140,7 +140,7 @@
                         <div class="card-body">
                             <div class="form-group">
                                 <label>Meta Title</label>
-                                <input type="text" name="meta_title" class="form-control" placeholder="Meta title" />
+                                <input type="text" name="meta_title" value="{{old('meta_title')}}" class="form-control" placeholder="Meta title" />
                                 <span class="text-danger">
                                     @error('meta_title')
                                         {{ $message }}
@@ -149,7 +149,7 @@
                             </div>
                             <div class="form-group">
                                 <label>Meta Keyword</label>
-                                <input type="text" name="meta_keyword" class="form-control" placeholder="Meta Keyword" />
+                                <input type="text" name="meta_keyword" class="form-control" value="{{old('meta_keyword')}}"  placeholder="Meta Keyword" />
                                 <span class="text-danger">
                                     @error('meta_keyword')
                                         {{ $message }}
@@ -158,7 +158,7 @@
                             </div>
                             <div class="form-group">
                                 <label>Meta Description</label>
-                                <input type="text" name="meta_description" class="form-control" placeholder="Meta Description" />
+                                <input type="text" name="meta_description" value="{{old('meta_description')}}" class="form-control" placeholder="Meta Description" />
                                 <span class="text-danger">
                                     @error('meta_description')
                                         {{ $message }}
@@ -170,7 +170,7 @@
                                     <span class="input-group-text">Meta Image</span>
                                 </div>
                                 <div class="custom-file">
-                                    <input type="file" accept="image/*" name="meta_image" class="custom-file-input" id="inputGroupFile01">
+                                    <input type="file" accept="image/*"  name="meta_image" class="custom-file-input" id="inputGroupFile01">
                                     <label class="custom-file-label" for="inputGroupFile01">Choose file</label>
                                     <span class="text-danger">
                                         @error('meta_image')

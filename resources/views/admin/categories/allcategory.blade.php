@@ -40,7 +40,7 @@
                                 @endphp
                                 @foreach ($categories as $category)
                                     <tr>
-                                        <th scope="row">{{$i}}</th>
+                                        <th scope="row">{{ $i }}</th>
                                         <td>{{ $category->name }}</td>
                                         <td>{{ $category->type }}</td>
                                         <td>{{ $category->description }}</td>
@@ -52,17 +52,29 @@
                                                 src="{{ url('public/uploads') }}/{{ $category->banner_image }}"
                                                 alt=""></td>
                                         <td>
-                                            <span
-                                         
-                                                class="label label-inline label-light-primary font-weight-bold">{{ $category->status }}</span>
-                                            </td>
+                                            @if ($category->status == 'Published')
+                                                <span class="label label-inline label-light-success            font-weight-bold">{{ $category->status }}
+                                                </span>
+                                            @endif
+                                            @if ($category->status == 'Deactivate')
+                                                <span class="label label-inline label-light-primary            font-weight-bold">{{ $category->status }}
+                                                </span>
+                                            @endif
+                                            @if ($category->status == 'Trash')
+                                                <span class="label label-inline label-light-danger            font-weight-bold">{{ $category->status }}
+                                                </span>
+                                            @endif
+                                           
+                                        </td>
 
 
 
-                                        
+
                                         <td width="20%">
-                                            <a href="" class="btn btn-sm btn-primary">Update</a>
-                                            <a href="" class="btn btn-sm btn-danger">Delete</a>
+                                            <a href="{{ url('/admin/edit') }}/{{ $category->id }}"
+                                                class="btn btn-sm btn-primary">Update</a>
+                                            <a href="{{ url('/admin/delete') }}/{{ $category->id }}"
+                                                class="btn btn-sm btn-danger">Delete</a>
                                         </td>
                                     </tr>
                                     @php
@@ -70,12 +82,15 @@
                                     @endphp
                                 @endforeach
 
-                                
-                               
+
+
                             </tbody>
                         </table>
                         <div class="d-flex justify-content-center">
-                            {!! $categories->links() !!}
+                            {{ $categories->links('pagination::bootstrap-4') }}
+
+                            {{-- {{ $categories->links('pagination::simple-bootstrap-5') }} --}}
+                            {{-- {!! $categories->links() !!} --}}
                         </div>
 
 
