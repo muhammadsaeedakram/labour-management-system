@@ -16,8 +16,8 @@
                             <div class="card-header flex-wrap py-5">
                                 <div class="card-title">
                                     <h3 class="card-label">
-                                        All Categories
-                                        <div class="text-muted pt-2 font-size-sm">Manage All Categories</div>
+                                        Add New Category
+                                        <div class="text-muted pt-2 font-size-sm">General Information</div>
                                     </h3>
                                 </div>
                             </div>
@@ -136,8 +136,8 @@
                         <div class="card-header flex-wrap py-5">
                             <div class="card-title">
                                 <h3 class="card-label">
-                                    All Categories
-                                    <div class="text-muted pt-2 font-size-sm">Manage All Products Categories</div>
+                                    Add New Category
+                                    <div class="text-muted pt-2 font-size-sm">Metta Tags</div>
                                 </h3>
                             </div>
                         </div>
