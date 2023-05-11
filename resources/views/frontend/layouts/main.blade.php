@@ -1,3 +1,5 @@
 @include('frontend.layouts.header')
-@yield('main')
+@include('frontend.layouts.nav')
+@include('frontend.layouts.mobilenav')
+	@yield('main')
 @include('frontend.layouts.footer')
