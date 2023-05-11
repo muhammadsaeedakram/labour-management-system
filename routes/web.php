@@ -1,12 +1,15 @@
 <?php
 
+use App\Http\Controllers\Admin\AdminController;
+use App\Http\Controllers\Admin\Auth\LoginController;
 use App\Http\Controllers\frontend\addDetailController;
 use App\Http\Controllers\frontend\categoryController;
 use App\Http\Controllers\frontend\categoryDetailController;
 use App\Http\Controllers\frontend\indexController;
 use App\Http\Controllers\ProfileController;
-use Illuminate\Routing\Router;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Routing\Router;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -19,9 +22,7 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/admin',function(){
-    return view('admin.index');
-});
+
 
 // frontend Routes
 Route::get('/',[indexController::class,'index']);
@@ -29,9 +30,11 @@ Route::get('/category',[categoryController::class,'index']);
 Route::get('/category-detail',[categoryDetailController::class,'index']);
 Route::get('/ad-detail',[addDetailController::class,'index']);
 
+
 Route::get('/dashboard', function () {
     return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+})->middleware(['auth', 'w'])->name('dashboard');
+
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
@@ -39,5 +42,24 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
-require __DIR__.'/auth.php';
 
+
+// Admin Routes
+Route::group(['prefix' => 'admin'], function()
+{
+    Route::get('login', [LoginController::class, 'login'])->name('admin.login');;
+    Route::POST('loginprocess', [LoginController::class, 'loginprocess']);
+    Route::middleware('admin')->group(function () {
+        Route::get('logout', [LoginController::class, 'logout']);
+        Route::get('dashboard', [AdminController::class, 'dashboard'])->name('admindashboard');
+        Route::get('addcategory',[AdminController::class,'showCategory']);
+        Route::post('addcategory',[AdminController::class,'createCategory']);
+        Route::get('allcategory',[AdminController::class,'allCategory']);
+    });
+    
+});
+
+
+
+
+require __DIR__.'/auth.php';
