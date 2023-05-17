@@ -192,13 +192,19 @@
                     <div class="d-flex align-items-center p-8 rounded-top">
                         <!--begin::Symbol-->
                         <div class="symbol symbol-md bg-light-primary mr-3 flex-shrink-0">
-                            <img src="{{asset('public/admin/media/users/300_21.jpg')}}" alt="" />
+                            <img 
+                            @if (Auth::user()->image)
+                                src="{{url('public/uploads')}}/{{Auth::user()->image}}" 
+                            @else
+                                src="{{asset('public/admin/media/custom/account-drop.svg')}}"
+                            @endif
+                            alt="" />
                         </div>
                         <!--end::Symbol-->
                         <!--begin::Text-->
                         <div class="text-dark m-0 flex-grow-1 mr-3 font-size-h5">
                             {{ Auth::user()->name }} <br>
-                            <small>{{ Auth::user()->type }}</small>
+                            <small>{{ ucfirst( Auth::user()->user_type) }}</small>
                         </div>
                         <!--end::Text-->
                     </div>

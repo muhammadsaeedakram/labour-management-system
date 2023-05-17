@@ -81,6 +81,7 @@
 <!--begin::Page Vendors(used by this page)-->
 <script src="{{asset('public/admin/plugins/custom/fullcalendar/fullcalendar.bundle.js?v=7.0.6')}}"></script>
 <!--end::Page Vendors-->
+<script src="{{asset('public/admin/js/pages/crud/forms/editors/summernote.js?v=7.0.6')}}"></script>
 <script src="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote.min.js"></script>
 <!--begin::Page Scripts(used by this page)-->
 <script src="{{asset('public/admin/js/pages/widgets.js?v=7.0.6')}}"></script>

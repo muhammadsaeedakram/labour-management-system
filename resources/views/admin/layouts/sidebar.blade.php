@@ -125,12 +125,22 @@
                             </li>
                             <li class="menu-item" aria-haspopup="true">
                                 <a href="{{ url('admin/blogs/blogcategories') }}" class="menu-link">
-                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">Blogs Categories</span>
+                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">Add Categories</span>
+                                </a>
+                            </li>
+                            <li class="menu-item" aria-haspopup="true">
+                                <a href="{{ url('admin/blogs/allcategories') }}" class="menu-link">
+                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">Blog Categories</span>
+                                </a>
+                            </li>
+                            <li class="menu-item" aria-haspopup="true">
+                                <a href="{{ url('admin/blogs/addblog') }}" class="menu-link">
+                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">Add Blog</span>
                                 </a>
                             </li>
                             <li class="menu-item" aria-haspopup="true">
                                 <a href="{{ url('admin/blogs/allblogs') }}" class="menu-link">
-                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">ALL Blogs</span>
+                                    <i class="menu-bullet menu-bullet-dot"><span></span></i><span class="menu-text">All Blogs</span>
                                 </a>
                             </li>
                         </ul>

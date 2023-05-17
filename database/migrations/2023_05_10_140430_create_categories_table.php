@@ -15,18 +15,18 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('url');
-            $table->string('type')->nullable();
-            $table->string('description')->nullable();
+            $table->string('type');
+            $table->string('description');
             $table->text('icon')->nullable();
             $table->text('image')->nullable();
             $table->text('banner_image')->nullable();
             $table->enum('status', ['Published', 'Deactivate ', 'Trash']);
             $table->unsignedBigInteger('add_user_id');
             $table->foreign('add_user_id')->references('id')->on('users');
-            $table->string('meta_title');
-            $table->string('meta_keyword');
-            $table->string('meta_description');
-            $table->string('meta_image');
+            $table->string('meta_title')->nullable();
+            $table->string('meta_keyword')->nullable();
+            $table->string('meta_description')->nullable();
+            $table->string('meta_image')->nullable();
             $table->timestamps();
         });
     }
