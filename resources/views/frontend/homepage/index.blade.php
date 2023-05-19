@@ -5,9 +5,9 @@
             <div class="banner-content">
                 <h1>The best place to buy your house, sell your car or find a job</h1>
                 <div class="headersearch-main">
-                    
+
                     <div class="search-categories">
-                        
+
                     </div>
                     <div class="form-header-search">
                         <form>
@@ -24,7 +24,7 @@
         </div>
     </section>
 
-    
+
     <section class="section recomend-part">
         <div class="container">
             <div class="row">
@@ -41,7 +41,8 @@
                     <div class="recomend-slider slider-arrow">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/01.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/01.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i
                                         class="fas fa-clipboard-check"></i><span>recommend</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -71,7 +72,8 @@
                         </div>
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/03.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/03.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i
                                         class="fas fa-clipboard-check"></i><span>recommend</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -101,7 +103,8 @@
                         </div>
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/10.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/10.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i
                                         class="fas fa-clipboard-check"></i><span>recommend</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -131,7 +134,8 @@
                         </div>
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/09.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/09.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i
                                         class="fas fa-clipboard-check"></i><span>recommend</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -161,7 +165,8 @@
                         </div>
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/02.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/02.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i
                                         class="fas fa-clipboard-check"></i><span>recommend</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -215,7 +220,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/01.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/01.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -247,7 +253,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/02.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/02.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -279,7 +286,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/03.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/03.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -311,7 +319,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/04.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/04.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -343,7 +352,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/05.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/05.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -375,7 +385,8 @@
                 <div class="col-md-11 col-lg-8 col-xl-6">
                     <div class="product-card standard">
                         <div class="product-media">
-                            <div class="product-img"><img src="{{url('/public/frontend/images/product/06.jpg')}}" alt="product"></div>
+                            <div class="product-img"><img src="{{ url('/public/frontend/images/product/06.jpg') }}"
+                                    alt="product"></div>
                             <div class="cross-vertical-badge product-badge"><i
                                     class="fas fa-bolt"></i><span>trending</span></div>
                             <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -440,7 +451,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/07.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/07.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -472,7 +484,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/08.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/08.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -504,7 +517,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/09.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/09.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -536,7 +550,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/10.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/10.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -568,7 +583,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/11.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/11.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -600,7 +616,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/13.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/13.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -632,7 +649,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/14.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/14.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -664,7 +682,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/15.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/15.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -700,7 +719,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/08.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/08.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -732,7 +752,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/07.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/07.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -764,7 +785,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/10.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/10.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -796,7 +818,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/09.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/09.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -828,7 +851,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/13.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/13.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -860,7 +884,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/11.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/11.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -892,7 +917,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/15.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/15.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -924,7 +950,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/14.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/14.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -960,7 +987,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/15.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/15.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -992,7 +1020,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/07.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/07.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -1024,7 +1053,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/09.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/09.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -1056,7 +1086,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/10.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/10.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -1088,7 +1119,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/08.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/08.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -1120,7 +1152,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/13.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/13.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge sale">sale</span></div>
@@ -1152,7 +1185,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/14.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/14.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge rent">rent</span></div>
@@ -1184,7 +1218,8 @@
                     <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
                         <div class="product-card">
                             <div class="product-media">
-                                <div class="product-img"><img src="{{url('/public/frontend/images/product/11.jpg')}}" alt="product"></div>
+                                <div class="product-img"><img src="{{ url('/public/frontend/images/product/11.jpg') }}"
+                                        alt="product"></div>
                                 <div class="cross-vertical-badge product-badge"><i class="fas fa-fire"></i><span>top
                                         niche</span></div>
                                 <div class="product-type"><span class="flat-badge booking">booking</span></div>
@@ -1298,373 +1333,36 @@
                 </div>
             </div>
             <div class="row">
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/electronics.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>electronics</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>television</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>Generetor</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>Washing machine</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>air condition</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>iron</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/gadgets.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>gadgets</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>computer</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>mobile</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>camera</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dron</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>airphone</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/furnitures.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>furnitures</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>dyning table</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>chair</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>sofa</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>tea table</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dressing table</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/animals.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>animals</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>dyning table</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>chair</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>sofa</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>tea table</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dressing table</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/fashions.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>fashions</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>jeans</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>underware</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>shirt</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>jacket</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>shorts</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/motorbikes.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>motorbikes</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>dyning table</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>chair</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>sofa</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>tea table</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dressing table</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/properties.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>properties</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>dyning table</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>chair</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>sofa</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>tea table</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dressing table</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
-                    <div class="category-card">
-                        <div class="category-head"><img src="{{url('/public/frontend/images/category/automobiles.jpg')}}" alt="category"><a
-                                href="{{url('/category-detail')}}" class="category-content">
-                                <h4>automobiles</h4>
-                                <p>(3678)</p>
-                            </a></div>
-                        <ul class="category-list">
-                            <li><a href="#">
-                                    <h6>dyning table</h6>
-                                    <p>(34)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>chair</h6>
-                                    <p>(24)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>sofa</h6>
-                                    <p>(12)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>tea table</h6>
-                                    <p>(19)</p>
-                                </a></li>
-                            <li><a href="#">
-                                    <h6>dressing table</h6>
-                                    <p>(56)</p>
-                                </a></li>
-                        </ul>
-                    </div>
-                </div>
+                @foreach ($categories as $category)
+                        <div class="col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                            <div class="category-card">
+                                <div class="category-head"><img
+                                        src="{{ url('public/uploads') }}/{{ $category->banner_image }}"
+                                        alt="category"><a href="{{ url('category') }}/{{ $category->url }}" class="category-content">
+                                        <h4>{{$category->name}}</h4>
+                                        <p>(3678)</p>
+                                    </a></div>
+                                    @foreach(DB::table('categories')->where('child_of' , $category->id)->limit(5)->orderby('created_at')->get() as $c)
+                                    <ul class="category-list">  
+                                            <li><a href="{{ url('category') }}/{{ $c->url }}">
+                                                <h6>{{ $c->name }}</h6>
+                                                <p>(34)</p>
+                                            </a></li>
+                                    </ul>
+                                    @endforeach
+                            </div>
+                        </div>
+                @endforeach
             </div>
             <div class="row">
                 <div class="col-lg-12">
-                    <div class="center-20"><a href="{{url('/category')}}" class="btn btn-inline"><i
+                    <div class="center-20"><a href="{{ url('/category') }}" class="btn btn-inline"><i
                                 class="fas fa-eye"></i><span>view all categories</span></a></div>
                 </div>
             </div>
         </div>
     </section>
-    <section class="intro-part">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-center-heading">
-                        <h2>Do you have something to advertise?</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit aspernatur illum vel sunt libero
-                            voluptatum repudiandae veniam maxime tenetur.</p><a href="ad-post.html"
-                            class="btn btn-outline"><i class="fas fa-plus-circle"></i><span>post your ad</span></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="price-part">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-center-heading">
-                        <h2>Best Reliable Pricing Plans</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit aspernatur illum vel sunt libero
-                            voluptatum repudiandae veniam maxime tenetur.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-lg-4">
-                    <div class="price-card">
-                        <div class="price-head"><i class="flaticon-bicycle"></i>
-                            <h3>$00</h3>
-                            <h4>Free Plan</h4>
-                        </div>
-                        <ul class="price-list">
-                            <li><i class="fas fa-plus"></i>
-                                <p>1 Regular Ad for 7 days</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Credit card required</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Top or Featured Ad</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Ad will be bumped up</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>Limited Support</p>
-                            </li>
-                        </ul>
-                        <div class="price-btn"><a href="user-form.html" class="btn btn-inline"><i
-                                    class="fas fa-sign-in-alt"></i><span>Register Now</span></a></div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="price-card price-active">
-                        <div class="price-head"><i class="flaticon-car-wash"></i>
-                            <h3>$23</h3>
-                            <h4>Standard Plan</h4>
-                        </div>
-                        <ul class="price-list">
-                            <li><i class="fas fa-plus"></i>
-                                <p>1 Recom Ad for 30 days</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Featured Ad Available</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Ad will be bumped up</p>
-                            </li>
-                            <li><i class="fas fa-times"></i>
-                                <p>No Top Ad Available</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>Basic Support</p>
-                            </li>
-                        </ul>
-                        <div class="price-btn"><a href="user-form.html" class="btn btn-inline"><i
-                                    class="fas fa-sign-in-alt"></i><span>Register Now</span></a></div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="price-card">
-                        <div class="price-head"><i class="flaticon-airplane"></i>
-                            <h3>$49</h3>
-                            <h4>Premium Plan</h4>
-                        </div>
-                        <ul class="price-list">
-                            <li><i class="fas fa-plus"></i>
-                                <p>1 Featured Ad for 60 days</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>Access to All features</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>With Recommended</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>Ad Top Category</p>
-                            </li>
-                            <li><i class="fas fa-plus"></i>
-                                <p>Priority Support</p>
-                            </li>
-                        </ul>
-                        <div class="price-btn"><a href="user-form.html" class="btn btn-inline"><i
-                                    class="fas fa-sign-in-alt"></i><span>Register Now</span></a></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+
     <section class="blog-part">
         <div class="container">
             <div class="row">
@@ -1680,11 +1378,12 @@
                 <div class="col-lg-12">
                     <div class="blog-slider slider-arrow">
                         <div class="blog-card">
-                            <div class="blog-img"><img src="{{url('/public/frontend/images/blog/01.jpg')}}" alt="blog">
+                            <div class="blog-img"><img src="{{ url('/public/frontend/images/blog/01.jpg') }}"
+                                    alt="blog">
                                 <div class="blog-overlay"><span class="marketing">Marketing</span></div>
                             </div>
                             <div class="blog-content"><a href="#" class="blog-avatar"><img
-                                        src="{{url('/public/frontend/images/avatar/01.jpg')}}" alt="avatar"></a>
+                                        src="{{ url('/public/frontend/images/avatar/01.jpg') }}" alt="avatar"></a>
                                 <ul class="blog-meta">
                                     <li><i class="fas fa-user"></i>
                                         <p><a href="#">MironMahmud</a></p>
@@ -1703,11 +1402,12 @@
                             </div>
                         </div>
                         <div class="blog-card">
-                            <div class="blog-img"><img src="{{url('/public/frontend/images/blog/02.jpg')}}" alt="blog">
+                            <div class="blog-img"><img src="{{ url('/public/frontend/images/blog/02.jpg') }}"
+                                    alt="blog">
                                 <div class="blog-overlay"><span class="advertise">advertise</span></div>
                             </div>
                             <div class="blog-content"><a href="#" class="blog-avatar"><img
-                                        src="{{url('/public/frontend/images/avatar/02.jpg')}}" alt="avatar"></a>
+                                        src="{{ url('/public/frontend/images/avatar/02.jpg') }}" alt="avatar"></a>
                                 <ul class="blog-meta">
                                     <li><i class="fas fa-user"></i>
                                         <p><a href="#">LabonnoKhan</a></p>
@@ -1726,11 +1426,12 @@
                             </div>
                         </div>
                         <div class="blog-card">
-                            <div class="blog-img"><img src="{{url('/public/frontend/images/blog/03.jpg')}}" alt="blog">
+                            <div class="blog-img"><img src="{{ url('/public/frontend/images/blog/03.jpg') }}"
+                                    alt="blog">
                                 <div class="blog-overlay"><span class="safety">safety</span></div>
                             </div>
                             <div class="blog-content"><a href="#" class="blog-avatar"><img
-                                        src="{{url('/public/frontend/images/avatar/03.jpg')}}" alt="avatar"></a>
+                                        src="{{ url('/public/frontend/images/avatar/03.jpg') }}" alt="avatar"></a>
                                 <ul class="blog-meta">
                                     <li><i class="fas fa-user"></i>
                                         <p><a href="#">MironMahmud</a></p>
@@ -1749,11 +1450,12 @@
                             </div>
                         </div>
                         <div class="blog-card">
-                            <div class="blog-img"><img src="{{url('/public/frontend/images/blog/04.jpg')}}" alt="blog">
+                            <div class="blog-img"><img src="{{ url('/public/frontend/images/blog/04.jpg') }}"
+                                    alt="blog">
                                 <div class="blog-overlay"><span class="security">security</span></div>
                             </div>
                             <div class="blog-content"><a href="#" class="blog-avatar"><img
-                                        src="{{url('/public/frontend/images/avatar/04.jpg')}}" alt="avatar"></a>
+                                        src="{{ url('/public/frontend/images/avatar/04.jpg') }}" alt="avatar"></a>
                                 <ul class="blog-meta">
                                     <li><i class="fas fa-user"></i>
                                         <p><a href="#">TahminaBonny</a></p>

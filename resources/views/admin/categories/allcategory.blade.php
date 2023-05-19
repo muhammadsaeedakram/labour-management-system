@@ -1,7 +1,6 @@
 @extends('admin.layouts.main')
 
 @section('main-content')
-
 <div class="content d-flex flex-column flex-column-fluid" id="kt_content">
     <!--begin::Entry-->
     <div class="d-flex flex-column-fluid">
@@ -54,7 +53,12 @@
                                     <td>{{ $category->name }}</td>
                                     <td>{{ $category->type }}</td>
                                     <td>
-                                          {{ DB::table('categories')->where('id' , $category->child_of)->first()->name }}                                   
+                                        @if ($category->child_of)
+                                           {{DB::table('categories')->where('id' , $category->child_of)->first()->name }} 
+                                        @else
+                                            Null
+                                        @endif
+
                                     </td>
                                     <td>
                                         @if ($category->status == 'Published')

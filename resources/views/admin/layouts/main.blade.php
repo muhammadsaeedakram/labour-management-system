@@ -88,6 +88,7 @@
 <script src="{{ asset('public/carrier/js/pages/crud/forms/widgets/select2.js?v=7.0.6') }}" type="text/javascript"></script>
 <script src="{{asset('public/admin/js/pages/crud/ktdatatable/base/data-local.js?v=7.0.6')}}"></script>
 <script src="{{ asset('public/admin/js/custom.js') }}"></script>
+<script src="{{asset('public/admin/js/pages/crud/forms/widgets/form-repeater.js?v=7.0.6')}} "></script>
 <!--end::Page Scripts-->
 
 <script type="text/javascript">

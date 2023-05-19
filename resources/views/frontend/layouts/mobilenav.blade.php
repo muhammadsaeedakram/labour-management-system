@@ -4,9 +4,16 @@
          <a href="index.html" class="mobile-widget">
             <i class="fas fa-home"></i><span>home</span>
          </a>
-         <a href="user-form.html" class="mobile-widget">
-            <i class="fas fa-user"></i><span>join me</span>
-         </a>
+         @if (Auth::check())
+            <a href="" class="mobile-widget">
+               <i class="fas fa-user"></i><span>{{Auth::user()->name}}</span>
+            </a>
+         @else
+            <a href="{{route('login')}}" class="mobile-widget">
+               <i class="fas fa-user"></i><span>join me</span>
+            </a>
+         @endif
+        
          <a href="ad-post.html" class="mobile-widget plus-btn">
             <i class="fas fa-plus"></i><span>Ad Post</span>
          </a>

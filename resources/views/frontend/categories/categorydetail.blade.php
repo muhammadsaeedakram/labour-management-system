@@ -5,11 +5,14 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="single-content">
-                        <h2>category details</h2>
+                        <h2>{{ $category->name }}</h2>
                         <ol class="breadcrumb">
-                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-                            <li class="breadcrumb-item"><a href="category-list.html">category-list</a></li>
-                            <li class="breadcrumb-item active" aria-current="page">category-details</li>
+                            <li class="breadcrumb-item"><a href="{{ url('') }}">Home</a></li>
+                            <li class="breadcrumb-item"><a href="{{ url('category') }}">Categories</a></li>
+                            @if($category->child_of)
+                            <li class="breadcrumb-item"><a href="{{ url('category') }}/{{ DB::table('categories')->where('id' , $category->child_of)->first()->url }}">{{ DB::table('categories')->where('id' , $category->child_of)->first()->name }}</a></li>
+                            @endif
+                            <li class="breadcrumb-item active" aria-current="page">{{ $category->name }}</li>
                         </ol>
                     </div>
                 </div>

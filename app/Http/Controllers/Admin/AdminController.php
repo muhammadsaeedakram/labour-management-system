@@ -1,10 +1,13 @@
 <?php
 
 namespace App\Http\Controllers\Admin;
+use App\Models\country;
 use Illuminate\Support\Facades\Hash;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 use App\Http\Controllers\Controller;
+use App\Models\attribute;
+use App\Models\child_attributes;
 use App\Models\Blog;
 use App\Models\Blogcategories;
 use App\Models\category;
@@ -376,4 +379,152 @@ class AdminController extends Controller
         $profile->update();
         return redirect('admin/profile')->with('success', 'Profile Updated Successfully');
     }
+
+    public function addattribute(){
+        $categories = category::all()->whereNull('child_of');
+        $data = compact('categories');
+        return view('admin.attributes.addattribute')->with($data);
+    }
+
+    public function storeAttribute(Request $request){
+        $request->validate([
+            "category_id" => "required",
+            "attribute_label" => "required",
+            "attribute_type" => "required"
+        ]);
+
+        $attribute = new attribute;
+        
+        $attribute->add_user_id = $request['add_user_id'];
+        $attribute->category_id = $request['category_id'];
+        $attribute->attribute_label = $request['attribute_label'];
+        $attribute->attribute_type = $request['attribute_type'];
+
+        $attribute->save();
+        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Added successfully');
+    }
+
+    public function allattribute(){
+        $attribute = attribute::paginate(6);
+        $data = compact('attribute');
+        return view('admin.attributes.allattribute')->with($data);
+    }
+    public function deleteAttribute($id){
+        $attribute = attribute::find($id);
+        $attribute->delete();
+        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Deleted Successfully');
+    }
+    public function editAttribute($id){
+        $categories = category::all()->whereNull('child_of');
+        $attribute = attribute::find($id);
+        $data = compact('attribute','categories');
+        return view('admin.attributes.editattribute')->with($data);
+    }
+    public function updateAttribute($id , Request $request){
+        $request->validate([
+            "category_id" => "required",
+            "attribute_label" => "required",
+            "attribute_type" => "required"
+        ]);
+
+        $attribute = attribute::find($id);
+        
+        $attribute->add_user_id = $request['add_user_id'];
+        $attribute->category_id = $request['category_id'];
+        $attribute->attribute_label = $request['attribute_label'];
+        $attribute->attribute_type = $request['attribute_type'];
+
+        $attribute->update();
+        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Updated successfully');
+    }
+    public function addchildattribute($id){
+        $data = compact('id');
+        return view('admin.attributes.addchildattribute')->with($data);
+    }
+    
+    public function storeChildAttribute(Request $request){       
+        foreach($request->child as $r)
+        {
+            $data = new child_attributes();
+            $data->name = $r;
+            $data->attribute_id = $request->id;
+            $data->save();
+        }
+        return redirect('admin/attribute/allattribute')->with('success', 'Child Attribute Added successfully');
+    }
+
+    public function updatechildattribute($id){
+        $data = compact('id');
+        return view('admin.attributes.addchildattribute')->with($data);
+    }
+
+    public function updatechildattributestore($value , $id){       
+        $data = child_attributes::find($id);
+        $data->name = $value;
+        $data->save();
+    }
+    public function deletechildattribute($id){       
+        $data = child_attributes::find($id);
+        $data->delete();
+    }
+
+    //location
+    public function addcountry(){
+        $country = country::all();
+        $data = compact('country');       
+        return view('admin.locations.addcountry')->with($data);
+    }
+
+    public function storeCountry(Request $request){
+        $request->validate([
+            "add_user_id" => "required",
+            "country" => "required",
+        ]);
+
+        $country = new country;
+
+
+        $country->add_user_id = $request['add_user_id'];
+        $country->name = $request['country'];
+        $country->meta_title = $request['meta_title'];
+        $country->meta_keyword = $request['meta_keyword'];
+        $country->meta_description = $request['meta_description'];
+
+        if ($request->hasFile('flag')) {
+            $flag = rand() . '.' . $request->file('flag')->getClientOriginalExtension();
+            $request->file('flag')->move(public_path('uploads'), $flag);
+            $country->flag = $flag;
+        }
+        if ($request->hasFile('country_banner')) {
+            $country_banner = rand() . '.' . $request->file('country_banner')->getClientOriginalExtension();
+            $request->file('country_banner')->move(public_path('uploads'), $country_banner);
+            $country->country_banner = $country_banner;
+        }
+        if ($request->hasFile('meta_image')) {
+            $meta_image = rand() . '.' . $request->file('meta_image')->getClientOriginalExtension();
+            $request->file('meta_image')->move(public_path('uploads'), $meta_image);
+            $country->meta_image = $meta_image;
+        }
+
+        $country->save();
+        return redirect('admin/location/addcountry')->with('success', 'Country Added successfully');
+
+    }
+
+    public function deletecountry($id){       
+        $data = country::find($id);
+        $data->delete();
+        return redirect('admin/location/addcountry')->with('success', 'Country Deleted successfully');
+    
+    }
+    // public function editcountry($id){       
+    //     $countryforedit = country::find($id);
+    //     return view('admin.locations.addcountry')->with($countryforedit);
+    // }
+
+
+
+
+    
+    
 }

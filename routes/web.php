@@ -2,10 +2,7 @@
 
 use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\Auth\LoginController;
-use App\Http\Controllers\frontend\addDetailController;
-use App\Http\Controllers\frontend\categoryController;
-use App\Http\Controllers\frontend\categoryDetailController;
-use App\Http\Controllers\frontend\indexController;
+use App\Http\Controllers\frontend\siteController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Routing\Router;
@@ -24,23 +21,30 @@ use Illuminate\Routing\Router;
 
 
 
+
 // frontend Routes
-Route::get('/', [indexController::class, 'index']);
-Route::get('/category', [categoryController::class, 'index']);
-Route::get('/category-detail', [categoryDetailController::class, 'index']);
-Route::get('/ad-detail', [addDetailController::class, 'index']);
+Route::get('/register', [siteController::class, 'register']);
+Route::post('custom-registration', [siteController::class, 'customRegistration'])->name('register.custom'); 
+Route::get('login', [siteController::class, 'login'])->name('login');
+Route::post('custom-login', [siteController::class, 'customLogin'])->name('login.custom'); 
+Route::get('signout', [siteController::class, 'signOut'])->name('signout');
+Route::get('/', [siteController::class, 'landing'])->name('homepage');
+Route::get('/category', [siteController::class, 'category']);
+Route::get('/category/{id}', [siteController::class, 'categorydetail']);
+Route::get('/ad-detail', [siteController::class, 'add_detail']);
 
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'w'])->name('dashboard');
+
+// Route::get('/dashboard', function () {
+//     return view('dashboard');
+// })->middleware(['auth', 'w'])->name('dashboard');
 
 
-Route::middleware('auth')->group(function () {
-    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
-    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
-    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-});
+// Route::middleware('auth')->group(function () {
+//     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
+//     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
+//     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+// });
 
 
 
@@ -72,6 +76,21 @@ Route::group(['prefix' => 'admin'], function () {
         Route::get('/profile',[AdminController::class,"changepassword"]);
         Route::post('/profile',[AdminController::class,"updatepassword"]);
         Route::post('/information',[AdminController::class,"profileupdate"]);
+        Route::get('/attribute/allattribute',[AdminController::class,"allattribute"]);
+        Route::get('/attribute/addattribute',[AdminController::class,"addattribute"]);
+        Route::post('/attribute/addattribute',[AdminController::class,"storeAttribute"]);
+        Route::get('/attribute/delete/{id}',[AdminController::class,"deleteAttribute"]);
+        Route::get('/attribute/edit/{id}',[AdminController::class,"editAttribute"]);
+        Route::post('/attribute/updateattribute/{id}',[AdminController::class,"updateAttribute"]);
+        Route::get('/attribute/addchildattribute/{id}',[AdminController::class,"addchildattribute"]);
+        Route::post('/attribute/addchildattribute',[AdminController::class,"storeChildAttribute"]);
+        Route::get('/attribute/updatechildattribute/{id}',[AdminController::class,"updatechildattribute"]);
+        Route::get('/attribute/updatechildattributestore/{value}/{id}',[AdminController::class,"updatechildattributestore"]);
+        Route::get('/attribute/deletechildattribute/{id}',[AdminController::class,"deletechildattribute"]); 
+        Route::get('/location/addcountry',[AdminController::class,"addcountry"]); 
+        Route::post('/location/addcountry',[AdminController::class,"storeCountry"]); 
+        Route::get('/location/country/delete/{id}',[AdminController::class,"deletecountry"]); 
+        // Route::get('/location/country/edit/{id}',[AdminController::class,"editcountry"]); 
     });
 });
 

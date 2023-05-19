@@ -9,7 +9,7 @@
          <div class="header-right">
             <ul class="header-list">
                <li class="header-item">
-                    <a href="bookmark.html" class="mobile-widget"><i class="fas fa-home"></i><span>Home</span></a>
+                    <a href="{{url('/')}}" class="mobile-widget"><i class="fas fa-home"></i><span>Home</span></a>
                 </li>
                 <li class="header-item">
                     <a href="bookmark.html" class="mobile-widget"><i class="fas fa-bell"></i><span>Notifications</span></a>
@@ -20,9 +20,22 @@
                 <li class="header-item">
                     <a href="bookmark.html" class="mobile-widget"><i class="fas fa-envelope"></i><span>Messages</span></a>
                 </li>
-                <li class="header-item">
-                    <a href="bookmark.html" class="mobile-widget"><i class="fas fa-user"></i><span>Join Me</span></a>
-                </li>
+                @if (Auth::check())
+                    @if(Auth::user()->user_type == 'admin')
+                        <li class="header-item">
+                            <a href="{{ url('admin/dashboard') }}" class="mobile-widget"><span>Admin Dashboard</span></a>
+                        </li>
+                    @else
+                        <li class="header-item">
+                            <a href="" class="mobile-widget"><i class="fas fa-user"></i><span>{{Auth::user()->name}}</span></a>
+                        </li>
+                    @endif
+                @else
+                    <li class="header-item">
+                        <a href="{{route('login')}}" class="mobile-widget"><i class="fas fa-user"></i><span>Join Me</span></a>
+                    </li>
+                @endif
+                
             </ul>
             <a href="ad-post.html" class="btn btn-inline post-btn"><i
                class="fas fa-plus-circle"></i><span>post your ad</span></a>
