@@ -55,12 +55,23 @@ Route::group(['prefix' => 'admin'], function () {
     Route::middleware('admin')->group(function () {
         Route::get('logout', [LoginController::class, 'logout']);
         Route::get('dashboard', [AdminController::class, 'dashboard'])->name('admindashboard');
-        Route::get('addcategory', [AdminController::class, 'showCategory']);
-        Route::post('addcategory', [AdminController::class, 'createCategory']);
-        Route::get('allcategory', [AdminController::class, 'allCategory']);
-        Route::get('/delete/{id}', [AdminController::class, "delete"]);
-        Route::get('/edit/{id}', [AdminController::class, "edit"]);
-        Route::post('/update/{id}', [AdminController::class, "update"]);
+
+
+        // Service Type
+        Route::get('add-service-type', [AdminController::class, 'showServiceType']);
+        Route::post('add-service-type', [AdminController::class, 'createServiceType']);
+        Route::get('all-service-type', [AdminController::class, 'allservicetype']);
+        Route::get('service-type/delete/{id}', [AdminController::class, "delete"]);
+        Route::get('service-type/edit/{id}', [AdminController::class, "edit"]);
+        Route::post('service-type/update/{id}', [AdminController::class, "update"]);
+
+        //Services
+        Route::get('add-service', [AdminController::class, 'addservice']);
+        Route::post('add-service', [AdminController::class, 'storeservice']);
+        Route::get('all-service', [AdminController::class, 'allservices']);
+
+
+        // Blogs
         Route::get('/blogs/blogcategories', [AdminController::class, "blogcategory"]);
         Route::post('/blogs/blogcategories', [AdminController::class, "storeblogcategory"]);
         Route::get('/blogs/allcategories', [AdminController::class, "allblogcategories"]);
@@ -73,24 +84,24 @@ Route::group(['prefix' => 'admin'], function () {
         Route::get('/blogs/deleteblog/{id}', [AdminController::class, "deleteblog"]);
         Route::get('/blogs/editblog/{id}', [AdminController::class, "editblog"]);
         Route::post('/blogs/updateblog/{id}', [AdminController::class, "updateblog"]);
+
+        // Profile
         Route::get('/profile',[AdminController::class,"changepassword"]);
         Route::post('/profile',[AdminController::class,"updatepassword"]);
         Route::post('/information',[AdminController::class,"profileupdate"]);
-        Route::get('/attribute/allattribute',[AdminController::class,"allattribute"]);
-        Route::get('/attribute/addattribute',[AdminController::class,"addattribute"]);
-        Route::post('/attribute/addattribute',[AdminController::class,"storeAttribute"]);
-        Route::get('/attribute/delete/{id}',[AdminController::class,"deleteAttribute"]);
-        Route::get('/attribute/edit/{id}',[AdminController::class,"editAttribute"]);
-        Route::post('/attribute/updateattribute/{id}',[AdminController::class,"updateAttribute"]);
-        Route::get('/attribute/addchildattribute/{id}',[AdminController::class,"addchildattribute"]);
-        Route::post('/attribute/addchildattribute',[AdminController::class,"storeChildAttribute"]);
-        Route::get('/attribute/updatechildattribute/{id}',[AdminController::class,"updatechildattribute"]);
-        Route::get('/attribute/updatechildattributestore/{value}/{id}',[AdminController::class,"updatechildattributestore"]);
-        Route::get('/attribute/deletechildattribute/{id}',[AdminController::class,"deletechildattribute"]); 
-        Route::get('/location/addcountry',[AdminController::class,"addcountry"]); 
-        Route::post('/location/addcountry',[AdminController::class,"storeCountry"]); 
-        Route::get('/location/country/delete/{id}',[AdminController::class,"deletecountry"]); 
-        // Route::get('/location/country/edit/{id}',[AdminController::class,"editcountry"]); 
+
+
+
+
+
+       
+
+
+
+        
+
+        
+
     });
 });
 

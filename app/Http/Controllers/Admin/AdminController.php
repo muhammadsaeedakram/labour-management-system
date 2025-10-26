@@ -1,16 +1,16 @@
 <?php
 
 namespace App\Http\Controllers\Admin;
-use App\Models\country;
+use App\Models\servicetype;
+use App\Models\service;
 use Illuminate\Support\Facades\Hash;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 use App\Http\Controllers\Controller;
-use App\Models\attribute;
-use App\Models\child_attributes;
 use App\Models\Blog;
 use App\Models\Blogcategories;
-use App\Models\category;
+
+
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Auth;
@@ -21,13 +21,11 @@ class AdminController extends Controller
     {
         return view('admin.dashboard.index');
     }
-    public function showCategory()
+    public function showServiceType()
     {
-        $categories = category::all();
-        $data = compact('categories');
-        return view('admin.categories.addcategory')->with($data);
+        return view('admin.servicetypes.addservicetype');
     }
-    public function createCategory(Request $request)
+    public function createServiceType(Request $request)
     {
 
         $request->validate([
@@ -35,116 +33,171 @@ class AdminController extends Controller
             "name" => "required",
             "url" => "required",
             "description" => "required",
-            "type" => "required",
             'status' => 'required',
         ]);
 
-        $category = new category;
+        $servicetype = new servicetype();
 
-        $category->add_user_id = $request['add_user_id'];
-        $category->name = $request['name'];
-        $category->url = $request['url'];
-        $category->description = $request['description'];
-        $category->type = $request['type'];
-        $category->child_of = $request['child_of'];
-        $category->status = $request['status'];
-        $category->meta_title = $request['meta_title'];
-        $category->meta_keyword = $request['meta_keyword'];
-        $category->meta_description = $request['meta_description'];
+        $servicetype->add_user_id = $request['add_user_id'];
+        $servicetype->name = $request['name'];
+        $servicetype->url = $request['url'];
+        $servicetype->description = $request['description'];
+        $servicetype->status = $request['status'];
+        $servicetype->meta_title = $request['meta_title'];
+        $servicetype->meta_keyword = $request['meta_keyword'];
+        $servicetype->meta_description = $request['meta_description'];
 
         if ($request->hasFile('icon')) {
             $iconname = rand() . '.' . $request->file('icon')->getClientOriginalExtension();
             $request->file('icon')->move(public_path('uploads'), $iconname);
-            $category->icon = $iconname;
+            $servicetype->icon = $iconname;
         }
         if ($request->hasFile('image')) {
             $imagename = rand() . '.' . $request->file('image')->getClientOriginalExtension();
             $request->file('image')->move(public_path('uploads'), $imagename);
-            $category->image = $imagename;
+            $servicetype->image = $imagename;
         }
         if ($request->hasFile('banner_image')) {
             $banner_image = rand() . '.' . $request->file('banner_image')->getClientOriginalExtension();
             $request->file('banner_image')->move(public_path('uploads'), $banner_image);
-            $category->banner_image = $banner_image;
+            $servicetype->banner_image = $banner_image;
         }
         if ($request->hasFile('meta_image')) {
             $meta_image = rand() . '.' . $request->file('meta_image')->getClientOriginalExtension();
             $request->file('meta_image')->move(public_path('uploads'), $meta_image);
-            $category->meta_image = $meta_image;
+            $servicetype->meta_image = $meta_image;
         }
-        $category->save();
-        return redirect('admin/allcategory')->with('success', 'Category Added successfully');
+        $servicetype->save();
+        return redirect('admin/all-service-type')->with('success', 'Service Type Added successfully');
     }
 
-    public function allcategory()
+    public function allservicetype()
     {
-        $categories = category::orderBy('id', 'desc')->paginate(6);
-        $data = compact('categories');
-        return view('admin.categories.allcategory')->with($data);
+        $servicetype = servicetype::orderBy('id','desc')->paginate(6);
+        $data = compact('servicetype');
+        return view('admin.servicetypes.allservicetype')->with($data);
     }
 
     public function delete($id)
     {
-        $category = category::find($id);
-        if (!is_null($category)) {
-            $category->delete();
+        $servicetype = servicetype::find($id);
+        if (!is_null($servicetype)) {
+            $servicetype->delete();
         }
-        return redirect('admin/allcategory')->with('success', 'Category Deleted Successfully');
+        return redirect('admin/all-service-type')->with('success', 'Service Type Deleted Successfully');
     }
 
     public function edit($id)
     {
-        $category = category::find($id);
-        $allcategories = category::where('id','!=',$id)->get();
-        $data = compact('category','allcategories');
-        return view('admin.categories.editcategory')->with($data);
+        $servicetype = servicetype::find($id);
+        $data = compact('servicetype');
+        return view('admin.servicetypes.editservicetype')->with($data);
     }
 
     public function update($id, Request $request)
     {
-        $category = category::find($id);
+        $servicetype = servicetype::find($id);
         $request->validate([
             "add_user_id" => "required",
             "name" => "required",
             "url" => "required",
             "description" => "required",
-            "type" => "required",
             'status' => 'required',
         ]);
-        $category->add_user_id = $request['add_user_id'];
-        $category->name = $request['name'];
-        $category->url = $request['url'];
-        $category->description = $request['description'];
-        $category->type = $request['type'];
-        $category->child_of = $request['child_of'];
-        $category->status = $request['status'];
-        $category->meta_title = $request['meta_title'];
-        $category->meta_keyword = $request['meta_keyword'];
-        $category->meta_description = $request['meta_description'];
+        $servicetype->add_user_id = $request['add_user_id'];
+        $servicetype->name = $request['name'];
+        $servicetype->url = $request['url'];
+        $servicetype->description = $request['description'];
+        $servicetype->status = $request['status'];
+        $servicetype->meta_title = $request['meta_title'];
+        $servicetype->meta_keyword = $request['meta_keyword'];
+        $servicetype->meta_description = $request['meta_description'];
 
         if ($request->hasFile('icon')) {
             $iconname = rand() . '.' . $request->file('icon')->getClientOriginalExtension();
             $request->file('icon')->move(public_path('uploads'), $iconname);
-            $category->icon = $iconname;
+            $servicetype->icon = $iconname;
         }
         if ($request->hasFile('image')) {
             $imagename = rand() . '.' . $request->file('image')->getClientOriginalExtension();
             $request->file('image')->move(public_path('uploads'), $imagename);
-            $category->image = $imagename;
+            $servicetype->image = $imagename;
         }
         if ($request->hasFile('banner_image')) {
             $banner_image = rand() . '.' . $request->file('banner_image')->getClientOriginalExtension();
             $request->file('banner_image')->move(public_path('uploads'), $banner_image);
-            $category->banner_image = $banner_image;
+            $servicetype->banner_image = $banner_image;
         }
         if ($request->hasFile('meta_image')) {
             $meta_image = rand() . '.' . $request->file('meta_image')->getClientOriginalExtension();
             $request->file('meta_image')->move(public_path('uploads'), $meta_image);
-            $category->meta_image = $meta_image;
+            $servicetype->meta_image = $meta_image;
         }
-        $category->update();
-        return redirect('admin/allcategory')->with('success', 'Category Updated successfully');
+        $servicetype->update();
+        return redirect('admin/all-service-type')->with('success', 'Service Type Updated successfully');
     }
+
+    //Services
+
+    public function addservice(){
+        return view('admin.services.addservice');
+    }
+
+    public function storeservice(Request $request){
+        $request->validate([
+            "add_user_id" => "required",
+            "name" => "required",
+            "url" => "required",
+            "description" => "required",
+            "price" => "required",
+            'status' => 'required',
+        ]);
+
+        $service = new service();
+
+        $service->add_user_id = $request['add_user_id'];
+        $service->name = $request['name'];
+        $service->url = $request['url'];
+        $service->description = $request['description'];
+        $service->price = $request['price'];
+        $service->status = $request['status'];
+        $service->meta_title = $request['meta_title'];
+        $service->meta_keyword = $request['meta_keyword'];
+        $service->meta_description = $request['meta_description'];
+
+        if ($request->hasFile('icon')) {
+            $iconname = rand() . '.' . $request->file('icon')->getClientOriginalExtension();
+            $request->file('icon')->move(public_path('uploads'), $iconname);
+            $service->icon = $iconname;
+        }
+        if ($request->hasFile('image')) {
+            $imagename = rand() . '.' . $request->file('image')->getClientOriginalExtension();
+            $request->file('image')->move(public_path('uploads'), $imagename);
+            $service->image = $imagename;
+        }
+        if ($request->hasFile('banner_image')) {
+            $banner_image = rand() . '.' . $request->file('banner_image')->getClientOriginalExtension();
+            $request->file('banner_image')->move(public_path('uploads'), $banner_image);
+            $service->banner_image = $banner_image;
+        }
+        if ($request->hasFile('meta_image')) {
+            $meta_image = rand() . '.' . $request->file('meta_image')->getClientOriginalExtension();
+            $request->file('meta_image')->move(public_path('uploads'), $meta_image);
+            $service->meta_image = $meta_image;
+        }
+        $service->save();
+        return redirect('admin/all-service')->with('success', 'Service Added successfully');
+    }
+
+    public function allservices(){
+        $service = service::orderBy('id','desc')->paginate(6);
+        $data = compact('service');
+        return view('admin.services.allservice')->with($data);
+    }
+
+
+
+    //Blogs
 
     public function blogcategory()
     {
@@ -343,6 +396,9 @@ class AdminController extends Controller
         return redirect('admin/blogs/allblogs')->with('success', 'Blog Updated successfully');
     }
     
+
+    //Profile
+    
     public function changepassword(){
         return view('admin.myprofile.profile');
     }
@@ -380,151 +436,11 @@ class AdminController extends Controller
         return redirect('admin/profile')->with('success', 'Profile Updated Successfully');
     }
 
-    public function addattribute(){
-        $categories = category::all()->whereNull('child_of');
-        $data = compact('categories');
-        return view('admin.attributes.addattribute')->with($data);
-    }
+   
 
-    public function storeAttribute(Request $request){
-        $request->validate([
-            "category_id" => "required",
-            "attribute_label" => "required",
-            "attribute_type" => "required"
-        ]);
-
-        $attribute = new attribute;
-        
-        $attribute->add_user_id = $request['add_user_id'];
-        $attribute->category_id = $request['category_id'];
-        $attribute->attribute_label = $request['attribute_label'];
-        $attribute->attribute_type = $request['attribute_type'];
-
-        $attribute->save();
-        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Added successfully');
-    }
-
-    public function allattribute(){
-        $attribute = attribute::paginate(6);
-        $data = compact('attribute');
-        return view('admin.attributes.allattribute')->with($data);
-    }
-    public function deleteAttribute($id){
-        $attribute = attribute::find($id);
-        $attribute->delete();
-        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Deleted Successfully');
-    }
-    public function editAttribute($id){
-        $categories = category::all()->whereNull('child_of');
-        $attribute = attribute::find($id);
-        $data = compact('attribute','categories');
-        return view('admin.attributes.editattribute')->with($data);
-    }
-    public function updateAttribute($id , Request $request){
-        $request->validate([
-            "category_id" => "required",
-            "attribute_label" => "required",
-            "attribute_type" => "required"
-        ]);
-
-        $attribute = attribute::find($id);
-        
-        $attribute->add_user_id = $request['add_user_id'];
-        $attribute->category_id = $request['category_id'];
-        $attribute->attribute_label = $request['attribute_label'];
-        $attribute->attribute_type = $request['attribute_type'];
-
-        $attribute->update();
-        return redirect('admin/attribute/allattribute')->with('success', 'Attribute Updated successfully');
-    }
-    public function addchildattribute($id){
-        $data = compact('id');
-        return view('admin.attributes.addchildattribute')->with($data);
-    }
-    
-    public function storeChildAttribute(Request $request){       
-        foreach($request->child as $r)
-        {
-            $data = new child_attributes();
-            $data->name = $r;
-            $data->attribute_id = $request->id;
-            $data->save();
-        }
-        return redirect('admin/attribute/allattribute')->with('success', 'Child Attribute Added successfully');
-    }
-
-    public function updatechildattribute($id){
-        $data = compact('id');
-        return view('admin.attributes.addchildattribute')->with($data);
-    }
-
-    public function updatechildattributestore($value , $id){       
-        $data = child_attributes::find($id);
-        $data->name = $value;
-        $data->save();
-    }
-    public function deletechildattribute($id){       
-        $data = child_attributes::find($id);
-        $data->delete();
-    }
-
-    //location
-    public function addcountry(){
-        $country = country::all();
-        $data = compact('country');       
-        return view('admin.locations.addcountry')->with($data);
-    }
-
-    public function storeCountry(Request $request){
-        $request->validate([
-            "add_user_id" => "required",
-            "country" => "required",
-        ]);
-
-        $country = new country;
-
-
-        $country->add_user_id = $request['add_user_id'];
-        $country->name = $request['country'];
-        $country->meta_title = $request['meta_title'];
-        $country->meta_keyword = $request['meta_keyword'];
-        $country->meta_description = $request['meta_description'];
-
-        if ($request->hasFile('flag')) {
-            $flag = rand() . '.' . $request->file('flag')->getClientOriginalExtension();
-            $request->file('flag')->move(public_path('uploads'), $flag);
-            $country->flag = $flag;
-        }
-        if ($request->hasFile('country_banner')) {
-            $country_banner = rand() . '.' . $request->file('country_banner')->getClientOriginalExtension();
-            $request->file('country_banner')->move(public_path('uploads'), $country_banner);
-            $country->country_banner = $country_banner;
-        }
-        if ($request->hasFile('meta_image')) {
-            $meta_image = rand() . '.' . $request->file('meta_image')->getClientOriginalExtension();
-            $request->file('meta_image')->move(public_path('uploads'), $meta_image);
-            $country->meta_image = $meta_image;
-        }
-
-        $country->save();
-        return redirect('admin/location/addcountry')->with('success', 'Country Added successfully');
-
-    }
-
-    public function deletecountry($id){       
-        $data = country::find($id);
-        $data->delete();
-        return redirect('admin/location/addcountry')->with('success', 'Country Deleted successfully');
-    
-    }
-    // public function editcountry($id){       
-    //     $countryforedit = country::find($id);
-    //     return view('admin.locations.addcountry')->with($countryforedit);
-    // }
+   
 
 
 
-
-    
     
 }
